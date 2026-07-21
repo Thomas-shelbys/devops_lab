@@ -1,5 +1,12 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 it is in main branch
 =======
 ikflfklfkjfejflkfoijfojfwjf
 >>>>>>> Develop
+=======
+ikflfklfkjfejflkfoijfojfwjf
+=======
+it is in main branch
+>>>>>>> d65373c (conflict)
+>>>>>>> 510cc64 (conflict)
