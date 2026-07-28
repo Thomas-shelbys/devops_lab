@@ -1,12 +1,8 @@
-<<<<<<< HEAD
-<<<<<<< HEAD
+
 it is in main branch
-=======
+
 ikflfklfkjfejflkfoijfojfwjf
->>>>>>> Develop
-=======
-ikflfklfkjfejflkfoijfojfwjf
-=======
+ikflfklfkjfejflkfoijfojfwjfy
+y
+
 it is in main branch
->>>>>>> d65373c (conflict)
->>>>>>> 510cc64 (conflict)
